@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+.markdown-collab/
+.playwright-mcp/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (never commit large data)
+data/
+*.db
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Test coverage
+htmlcov/
+.coverage
+coverage.xml
+.pytest_tmp/
+
+# Docker
+docker-compose.override.yml
+
+# Node (frontend)
+node_modules/
+.next/
+.next-dev/
+.next-*/
+out/
+.nuxt/
+.pnpm-store/
+test-results/
+playwright-report/
+*.tsbuildinfo
+
+# Build
+*.pyc
+*.pyo
+
+# AI logs are submitted by the pre-push hook to AI_LOG_SERVER, not committed to
+# Git because session.jsonl contains raw prompts. Keep the root structure while
+# ignoring runtime logs even if a tool is launched from a nested workspace.
+.ai-log/*.jsonl
+.ai-log/archive/
+**/.ai-log/*.jsonl
+**/.ai-log/archive/
+
+# Codex CLI cache
+.tmp-openai-docs-cache/
+
+# Temporary and output files
+tmp/
+output/
+report_data.json
+docs/plan_pdf.txt
+/.agents/scratch/
+/temp_api.ts
